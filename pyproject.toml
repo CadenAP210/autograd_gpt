@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scratchgrad"
+version = "0.1.0"
+description = "A reverse-mode autograd engine in NumPy and a small GPT trained with it, checked against PyTorch"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+torch = ["torch>=2.0"]
+
+[tool.setuptools]
+packages = ["scratchgrad"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
